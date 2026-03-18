@@ -1,0 +1,6 @@
+echo "best_model.h5
+dataset.zip
+__pycache__/
+node_modules/
+*.pyc
+.env" > .gitignore
